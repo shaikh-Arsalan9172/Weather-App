@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.continer {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f8ff;
+}
+
+
+.current-weather {
+  background-color: #d9bcff;
+}
+
+.current-weather .img {
+  width: 300px;
+  border-radius: 10px;
+  margin-top: 20px;
+  object-fit: cover;
+}
+
+#cityInput {
+  padding: 8px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  color: #aa7dff;
+  font-size: 15px;
+  font-weight: 600;
+
+}
+
+#cityInput:hover {
+  background-color: #aa7dff;
+  color: white;
+  transition: 0.4s;
+}
+
+.btn {
+  padding: 8px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #aa7dff;
+  font-size: 15px;
+  font-weight: 600;
+
+}
+
+.btn:hover {
+  background-color: #aa7dff;
+  color: white;
+  transition: 0.4s;
+}
+
+
+
+.info {
+
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.info h3 {
+  font-size: 25px;
+  color: #fff;
+
+}
+
+.info p {
+  font-size: 15px;
+  color: #fff;
+
+}
+
+
+
+
+#weather-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: auto;
+  background-color: #fff;
+  text-align: center;
+  background-color: #d9bcff;
+}
+
+.day-box {
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  padding: 5px;
+  width: 100px;
+  background: #ffffffbd;
+  color: #966fdf;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.day-box img {
+  width: 40px;
+  height: 40px;
+}
+
+.loca-name {
+  color: white;
+  padding: 8px;
+  font-size: 25px;
+  font-weight: 500;
+
+}
+
+.local-date {
+  color: white;
+  padding: 8px;
+  font-size: 25px;
+  font-weight: 500;
+
+}
+
+.weather-img {
+  width: 100px;
+  object-fit: cover;
+  padding: 0px;
+}
+
+.curr-temp {
+  color: white;
+  padding-top: 5px;
+  font-size: 28px;
+  font-weight: 500;
+
+}
+
+.curr-cond {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+
+}
+
+.curr-humi {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+
+}
+
+.curr-wind {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+#weekly-weather {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 17px;
+  font-weight: 600;
+}

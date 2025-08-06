@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather app</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+
+    <div class="continer">
+      <div id="weather-card">
+        <input type="text" id="cityInput" placeholder="Enter City name">
+        <button onclick="getWeather()" class="btn">Search</button>
+
+        <div id="current-weather" class="current-weather">
+          <img
+            src="https://static.vecteezy.com/system/resources/previews/000/694/773/non_2x/woman-searching-web-for-information-vector.jpg"
+            alt="current-img" class="img">
+          <div class="info">
+            <h3>Search City</h3>
+            <p>Find out the weather condition of the city</p>
+          </div>
+
+        </div>
+        <P id="error" class="error"></P>
+
+        <div id="weekly-weather">
+        </div>
+      </div>
+    </div>
+
+  </body>
+
+  </html>
+  <script src="main.js"></script>
+
+</html>
